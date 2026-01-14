@@ -9,5 +9,6 @@ public class Inici {
         gestor.afegir(new Alumne("Marc", 16, "marc@mail.com"));
 
         gestor.mostrar();
-    }
+    }  
+    //Cometari prova
 }
